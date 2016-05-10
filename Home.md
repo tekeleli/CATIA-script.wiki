@@ -18,7 +18,6 @@ you need to create:
 * geometrical sets:
     1. Geometrical Set.1 (usually is created by default)
     2. points
-    3. planes
-    4. circles
-    5. points_2
-    6. spline
+    3. circles
+    4. points_2
+    5. spline
