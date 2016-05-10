@@ -21,6 +21,9 @@ you need to create:
     3. circles
     4. points_2
     5. spline
+* geometry:
+    1. sketch named Sketch.2 lenged by parameter leg_length
+    2. point named Point.1 on this skecth with ratio 0
 
 You can change parameters to change it's length, levels count, inner diameter or outer diameter.
 My very first code but maybe it will be helpful for someone
