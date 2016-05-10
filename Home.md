@@ -22,5 +22,5 @@ you need to create:
     4. points_2
     5. spline
 
-You can change parameters to chenge it's length, levels count, inner diameter or outer diameter.
+You can change parameters to change it's length, levels count, inner diameter or outer diameter.
 My very first code but maybe it will be helpful for someone
